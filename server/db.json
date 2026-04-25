@@ -1,0 +1,58 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Nike Running Shoes",
+      "price": 2500,
+      "quantity": 10,
+      "image": "https://images.pexels.com/photos/1456705/pexels-photo-1456705.jpeg",
+      "category": "Shoes",
+      "description": "Comfortable running shoes for daily use."
+    },
+    {
+      "id": "2",
+      "name": "Adidas Ultraboost",
+      "price": 4000,
+      "quantity": 5,
+      "image": "https://images.pexels.com/photos/1456706/pexels-photo-1456706.jpeg",
+      "category": "Shoes",
+      "description": "High-performance running shoes with great cushioning."
+    },
+    {
+      "id": "3",
+      "name": "Puma Sports Sneakers",
+      "price": 1590,
+      "quantity": 15,
+      "image": "https://images.pexels.com/photos/1124466/pexels-photo-1124466.jpeg",
+      "category": "Shoes",
+      "description": "Lightweight sneakers for everyday wear."
+    },
+    {
+      "id": "4",
+      "name": "Reebok Training Shoes",
+      "price": 3000,
+      "quantity": 8,
+      "image": "https://images.pexels.com/photos/11946030/pexels-photo-11946030.jpeg",
+      "category": "Shoes",
+      "description": "Durable shoes ideal for gym workouts."
+    },
+    {
+      "id": "5",
+      "name": "New Balance Casual Shoes",
+      "price": 2000,
+      "quantity": 12,
+      "image": "https://images.pexels.com/photos/4277508/pexels-photo-4277508.jpeg",
+      "category": "Shoes",
+      "description": "Stylish and comfortable casual shoes."
+    },
+    {
+      "name": "s",
+      "price": "15",
+      "description": "ssddf",
+      "image": "url",
+      "category": "12",
+      "id": "4vXPAw3dxYQ"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
